@@ -1,0 +1,10 @@
+[
+  {"order_id": 7001, "city": "Mumbai", "product": "Wireless Mouse", "amount": 799},
+  {"order_id": 7002, "city": "Pune", "product": "Notebook Pack", "amount": 120},
+  {"order_id": 7003, "city": "Mumbai", "product": "Desk Lamp", "amount": 1499},
+  {"order_id": 7004, "city": "Delhi", "product": "USB-C Cable", "amount": 349},
+  {"order_id": 7005, "city": "Pune", "product": "Office Chair", "amount": 6999},
+  {"order_id": 7006, "city": "Mumbai", "product": "Headphones", "amount": 2499},
+  {"order_id": 7007, "city": "Delhi", "product": "Water Bottle", "amount": 299},
+  {"order_id": 7008, "city": "Pune", "product": "Mechanical Keyboard", "amount": 3499}
+]

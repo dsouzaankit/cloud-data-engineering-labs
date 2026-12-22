@@ -1,0 +1,9 @@
+{"order_id":"5001","customer_id":"C101","product":"Wireless Mouse","category":"Electronics","quantity":"2","amount":"1598.00","city":"Mumbai","status":"PLACED","event_time":"2026-09-21T09:12:44Z"}
+{"order_id":"5002","customer_id":"C102","product":"Notebook Pack","category":"Stationery","quantity":"5","amount":"600.00","city":" pune","status":"PLACED","event_time":"2026-09-21T09:40:03Z"}
+{"order_id":"5003","customer_id":"C103","product":"Desk Lamp","category":"Home","quantity":"1","amount":"1499.00","city":"AHMEDABAD","status":"PLACED","event_time":"2026-09-21T10:05:19Z"}
+{"order_id":"5001","customer_id":"C101","product":"Wireless Mouse","category":"Electronics","quantity":"2","amount":"1598.00","city":"Mumbai","status":"SHIPPED","event_time":"2026-09-21T16:30:00Z"}
+{"order_id":"5004","customer_id":"C104","product":"USB-C Cable","category":"Electronics","quantity":"3","amount":"N/A","city":"Delhi","status":"PLACED","event_time":"2026-09-21T11:22:51Z"}
+{"order_id":null,"customer_id":"C105","product":"Office Chair","category":"Furniture","quantity":"1","amount":"6999.00","city":"Bengaluru","status":"PLACED","event_time":"2026-09-21T12:01:37Z"}
+{"order_id":"5005","customer_id":"C106","product":"Water Bottle","category":"Home","quantity":"4","amount":"1196.00","city":"chennai ","status":"PLACED","event_time":"21/09/2026 13:45:10"}
+{"order_id":"5002","customer_id":"C102","product":"Notebook Pack","category":"Stationery","quantity":"5","amount":"600.00","city":" pune","status":"PLACED","event_time":"2026-09-21T09:40:03Z"}
+{"order_id":"5006","customer_id":"C107","product":"Whiteboard","category":"Stationery","quantity":"1","amount":"1899.00","city":"Hyderabad","status":"PLACED","event_time":"2026-09-21T15:10:26Z"}

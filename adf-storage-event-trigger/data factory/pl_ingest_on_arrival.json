@@ -1,0 +1,74 @@
+{
+  "name": "pl_ingest_on_arrival",
+  "properties": {
+    "activities": [
+      {
+        "name": "CopyNewFileToCurated",
+        "type": "Copy",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "0.12:00:00",
+          "retry": 0,
+          "retryIntervalInSeconds": 30,
+          "secureOutput": false,
+          "secureInput": false
+        },
+        "userProperties": [],
+        "typeProperties": {
+          "source": {
+            "type": "DelimitedTextSource",
+            "storeSettings": {
+              "type": "AzureBlobFSReadSettings",
+              "recursive": true,
+              "enablePartitionDiscovery": false
+            },
+            "formatSettings": {
+              "type": "DelimitedTextReadSettings"
+            }
+          },
+          "sink": {
+            "type": "ParquetSink",
+            "storeSettings": {
+              "type": "AzureBlobFSWriteSettings"
+            },
+            "formatSettings": {
+              "type": "ParquetWriteSettings"
+            }
+          },
+          "enableStaging": false
+        },
+        "inputs": [
+          {
+            "referenceName": "ds_landing_orders_csv",
+            "type": "DatasetReference",
+            "parameters": {
+              "fileName": {
+                "value": "@pipeline().parameters.fileName",
+                "type": "Expression"
+              }
+            }
+          }
+        ],
+        "outputs": [
+          {
+            "referenceName": "ds_curated_orders_parquet",
+            "type": "DatasetReference",
+            "parameters": {
+              "fileName": {
+                "value": "@replace(pipeline().parameters.fileName, '.csv', '.parquet')",
+                "type": "Expression"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "parameters": {
+      "fileName": {
+        "type": "string",
+        "defaultValue": "orders_2026-09-21.csv"
+      }
+    },
+    "annotations": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "ds_curated_orders_parquet",
+  "properties": {
+    "linkedServiceName": {
+      "referenceName": "ls_datalake",
+      "type": "LinkedServiceReference"
+    },
+    "parameters": {
+      "fileName": {
+        "type": "string"
+      }
+    },
+    "annotations": [],
+    "type": "Parquet",
+    "typeProperties": {
+      "location": {
+        "type": "AzureBlobFSLocation",
+        "fileName": {
+          "value": "@dataset().fileName",
+          "type": "Expression"
+        },
+        "folderPath": "orders",
+        "fileSystem": "curated"
+      },
+      "compressionCodec": "snappy"
+    },
+    "schema": []
+  }
+}

@@ -1,0 +1,8 @@
+{"event_id": "e-1001", "user_id": 5012, "event_type": "view", "product_code": "00042", "ts": "2024-03-01T09:14:22Z"}
+{"event_id": "e-1002", "user_id": 5012, "event_type": "add_to_cart", "product_code": "00042", "ts": "2024-03-01T09:15:40Z"}
+{"event_id": "e-1003", "user_id": 6233, "event_type": "view", "product_code": "01337", "ts": "2024-03-01T10:02:11Z"}
+{"event_id": "e-1004", "user_id": 6233, "event_type": "purchase", "product_code": "01337", "ts": "2024-03-01T10:09:58Z"}
+{"event_id": "e-1005", "user_id": 7841, "event_type": "view", "product_code": "04090", "ts": "2024-03-01T11:31:07Z"}
+{"event_id": "e-1006", "user_id": 7841, "event_type": "add_to_cart", "product_code": "00256", "ts": "2024-03-01T11:33:46Z"}
+{"event_id": "e-1007", "user_id": 5012, "event_type": "purchase", "product_code": "00256", "ts": "2024-03-01T12:00:19Z"}
+{"event_id": "e-1008", "user_id": 9020, "event_type": "view", "product_code": "00777", "ts": "2024-03-01T13:45:52Z"}

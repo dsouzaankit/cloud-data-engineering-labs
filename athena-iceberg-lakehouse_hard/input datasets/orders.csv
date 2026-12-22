@@ -1,0 +1,11 @@
+order_id,customer,product,status,amount,order_date
+1001,Aanya Rao,Hex Bolt M6,PLACED,12.00,2024-02-01
+1002,Diego Martins,Steel Bracket,PLACED,34.90,2024-02-01
+1003,Wei Chen,Sprocket 12T,SHIPPED,87.50,2024-02-02
+1004,Sara Okoye,Rubber Gasket,PLACED,10.50,2024-02-03
+1005,Liam Walsh,Ball Bearing 608,CANCELLED,22.00,2024-02-03
+1006,Mara Singh,Hose Clamp,SHIPPED,8.90,2024-02-04
+1007,Tomas Reyes,Copper Washer,PLACED,7.00,2024-02-05
+1008,Nadia Haddad,Spring Pin,CANCELLED,15.00,2024-02-05
+1009,Owen Park,Hex Bolt M6,SHIPPED,24.00,2024-02-06
+1010,Priya Nair,Steel Bracket,PLACED,69.80,2024-02-07

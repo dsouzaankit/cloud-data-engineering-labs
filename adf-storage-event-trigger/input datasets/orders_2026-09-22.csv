@@ -1,0 +1,5 @@
+order_id,order_date,customer_id,product,category,quantity,unit_price,city
+5006,2026-09-22,C106,Water Bottle,Home,4,299,Chennai
+5007,2026-09-22,C102,Mechanical Keyboard,Electronics,1,3499,Pune
+5008,2026-09-22,C107,Whiteboard,Stationery,1,1899,Hyderabad
+5009,2026-09-22,C101,Headphones,Electronics,1,2499,Mumbai

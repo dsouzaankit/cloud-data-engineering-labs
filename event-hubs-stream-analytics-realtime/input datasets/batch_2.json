@@ -1,0 +1,7 @@
+[
+  {"order_id": 7009, "city": "Chennai", "product": "Monitor Stand", "amount": 1299},
+  {"order_id": 7010, "city": "Mumbai", "product": "Webcam", "amount": 2199},
+  {"order_id": 7011, "city": "Chennai", "product": "Laptop Bag", "amount": 1599},
+  {"order_id": 7012, "city": "Delhi", "product": "Power Bank", "amount": 1799},
+  {"order_id": 7013, "city": "Mumbai", "product": "Phone Stand", "amount": 399}
+]

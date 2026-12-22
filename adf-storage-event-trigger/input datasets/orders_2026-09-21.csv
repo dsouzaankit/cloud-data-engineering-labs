@@ -1,0 +1,6 @@
+order_id,order_date,customer_id,product,category,quantity,unit_price,city
+5001,2026-09-21,C101,Wireless Mouse,Electronics,2,799,Mumbai
+5002,2026-09-21,C102,Notebook Pack,Stationery,5,120,Pune
+5003,2026-09-21,C103,Desk Lamp,Home,1,1499,Ahmedabad
+5004,2026-09-21,C104,USB-C Cable,Electronics,3,349,Delhi
+5005,2026-09-21,C105,Office Chair,Furniture,1,6999,Bengaluru

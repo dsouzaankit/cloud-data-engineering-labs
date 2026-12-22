@@ -1,0 +1,21 @@
+order_id,customer_name,email,product,category,quantity,unit_price,order_date,shipping_country,payment_method,status
+1001,Alice Smith,alice@example.com,Laptop,Electronics,1,999.99,2024-01-15,US,Credit Card,completed
+1002,Bob Jones,bob@example.com,Wireless Mouse,Electronics,2,29.99,2024-01-15,UK,PayPal,completed
+1003,Charlie Doe,charlie@example.com,Office Chair,Furniture,1,349.50,2024-01-16,IN,Credit Card,completed
+1004,Diana Prince,diana@example.com,USB-C Hub,Electronics,3,45.00,2024-01-16,US,Debit Card,pending
+1005,Ethan Hunt,ethan@example.com,Standing Desk,Furniture,1,599.00,2024-01-17,UK,Credit Card,completed
+1006,Fiona Apple,fiona@example.com,Mechanical Keyboard,Electronics,1,149.99,2024-01-17,DE,PayPal,completed
+1007,George Lucas,george@example.com,Monitor 27 inch,Electronics,2,399.99,2024-01-18,US,Credit Card,cancelled
+1008,Hannah Lee,hannah@example.com,Desk Lamp,Furniture,4,35.00,2024-01-18,IN,Debit Card,completed
+1009,Ivan Petrov,ivan@example.com,Webcam HD,Electronics,1,79.99,2024-01-19,DE,Credit Card,completed
+1010,Julia Chen,julia@example.com,Ergonomic Mouse,Electronics,2,69.99,2024-01-19,US,PayPal,pending
+1011,Kevin Brown,kevin@example.com,Bookshelf,Furniture,1,189.00,2024-01-20,UK,Credit Card,completed
+1012,Laura Garcia,laura@example.com,Laptop Stand,Electronics,1,49.99,2024-01-20,IN,Debit Card,completed
+1013,Mike Wilson,mike@example.com,Noise Cancelling Headphones,Electronics,1,299.99,2024-01-21,US,Credit Card,completed
+1014,Nina Patel,nina@example.com,Filing Cabinet,Furniture,2,125.00,2024-01-21,IN,PayPal,cancelled
+1015,Oscar Silva,oscar@example.com,Tablet,Electronics,1,449.00,2024-01-22,BR,Credit Card,completed
+1016,Paula Adams,paula@example.com,Office Rug,Furniture,1,199.99,2024-01-22,US,Debit Card,pending
+1017,Quinn Davis,quinn@example.com,Power Strip,Electronics,5,19.99,2024-01-23,UK,PayPal,completed
+1018,Rachel Kim,rachel@example.com,Whiteboard,Furniture,1,89.99,2024-01-23,US,Credit Card,completed
+1019,Sam Taylor,sam@example.com,External SSD 1TB,Electronics,1,109.99,2024-01-24,DE,Credit Card,completed
+1020,Tina Wang,tina@example.com,Plant Pot Set,Furniture,3,28.00,2024-01-24,IN,Debit Card,completed
