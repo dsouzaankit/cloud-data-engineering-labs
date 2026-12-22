@@ -1,6 +1,6 @@
 # Bronze and silver layers on Azure Databricks
 
-Lab: https://datavidhya.com/labs/databricks-medallion-bronze-silver/ (Medium, Azure). Done on 2026-12-16.
+Guided lab (Medium, Azure). Done on 2026-12-16.
 
 **Outcome:** 8 of 8 stages, nothing blocked. The code ran through the Databricks API instead of the
 notebook page (see below).

@@ -1,6 +1,6 @@
 # Glue crawler and Data Catalog
 
-Lab: https://datavidhya.com/labs/glue-crawler-catalog/ (Medium, AWS). Done on 2026-12-16.
+Guided lab (Medium, AWS). Done on 2026-12-16.
 
 **Outcome:** 7 of 7 stages, with a real crawler.
 

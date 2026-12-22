@@ -24,7 +24,7 @@ print("landing volume:", landing)
 # 3. Land day one (stands in for the order app dropping a file)
 import os, urllib.request
 
-SUPPLIER = "https://datavidhya-revamp.s3.amazonaws.com/labs/datavidhya-labs/databricks-medallion-bronze-silver/data/"
+SUPPLIER = "https://raw.githubusercontent.com/dsouzaankit/cloud-data-engineering-labs/main/databricks-medallion-bronze-silver/input%20datasets/"
 
 def land(file_name):
     os.makedirs(f"{landing}/orders", exist_ok=True)

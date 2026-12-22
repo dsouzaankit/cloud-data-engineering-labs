@@ -1,6 +1,6 @@
 # Iceberg lakehouse with Athena
 
-Lab: https://datavidhya.com/labs/athena-iceberg-lakehouse/ (Hard, run on 2026-12-16, region ap-south-1)
+Guided lab (Hard, run on 2026-12-16, region ap-south-1)
 
 ## Outcome
 

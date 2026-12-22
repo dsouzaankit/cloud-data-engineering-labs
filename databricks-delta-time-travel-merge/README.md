@@ -1,6 +1,6 @@
 # Delta Lake MERGE, time travel and RESTORE on Azure Databricks
 
-Lab: https://datavidhya.com/labs/databricks-delta-time-travel-merge/ (Medium, Azure). Done on 2026-12-16.
+Guided lab (Medium, Azure). Done on 2026-12-16.
 
 **Outcome:** 9 of 9 stages, nothing blocked. The code ran through the Databricks API instead of the
 notebook page (see below).

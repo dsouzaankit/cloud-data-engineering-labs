@@ -1,6 +1,6 @@
 # Start a Data Factory pipeline when a file lands
 
-Lab: https://datavidhya.com/labs/adf-storage-event-trigger/ (Medium, Azure). Done on 2026-12-16.
+Guided lab (Medium, Azure). Done on 2026-12-16.
 
 **Outcome:** 8 of 8 stages, nothing blocked. Files were uploaded in a different way than the lab describes (see below).
 

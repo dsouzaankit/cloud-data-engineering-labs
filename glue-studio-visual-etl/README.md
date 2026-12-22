@@ -1,6 +1,6 @@
 # Build a visual ETL job in Glue Studio
 
-Lab: https://datavidhya.com/labs/glue-studio-visual-etl/ (Medium, AWS). Done on 2026-12-16.
+Guided lab (Medium, AWS). Done on 2026-12-16.
 
 **Outcome:** 7 of 7 stages, nothing blocked or substituted. Glue accepted the job on this session's AWS
 account, unlike the accounts in the two earlier Glue labs.

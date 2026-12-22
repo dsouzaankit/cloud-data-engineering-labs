@@ -1,6 +1,6 @@
 # SQS and Lambda decoupling
 
-Lab: https://datavidhya.com/labs/sqs-lambda-decoupling/ (Medium, AWS). Done on 2026-12-16.
+Guided lab (Medium, AWS). Done on 2026-12-16.
 
 **Outcome:** all 7 stages were done in AWS and checked.
 

@@ -1,6 +1,6 @@
 # Count orders per city every minute with Event Hubs and Stream Analytics
 
-Lab: https://datavidhya.com/labs/event-hubs-stream-analytics-realtime/ (Medium, Azure). Done on 2026-12-16.
+Guided lab (Medium, Azure). Done on 2026-12-16.
 
 **Outcome:** 10 of 10 stages, nothing blocked or substituted.
 

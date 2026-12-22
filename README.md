@@ -3,7 +3,7 @@
 Eleven small data engineering projects on AWS, Azure, Databricks and Microsoft Fabric, covering batch ETL,
 incremental loads, event-driven ingestion, streaming and lakehouse tables.
 
-They are my worked solutions to the guided [DataVidhya cloud labs](https://datavidhya.com/labs/), run in
+They are my worked solutions to guided cloud labs, run in
 temporary sandbox accounts in December 2026. Each folder holds the code or pipeline definitions, the small
 input files, and a README with the results, any differences from the lab, and how to run it again.
 
@@ -32,4 +32,4 @@ input files, and a README with the results, any differences from the lab, and ho
 
 - Bucket, database and queue names belong to sandbox sessions that have ended. Replace them, and any
   `<placeholders>`, with your own.
-- The lab scenarios and sample data come from DataVidhya; the names and emails in the data are made up.
+- The lab scenarios and sample data come from [DataVidhya](https://datavidhya.com/labs/); the names and emails in the data are made up.

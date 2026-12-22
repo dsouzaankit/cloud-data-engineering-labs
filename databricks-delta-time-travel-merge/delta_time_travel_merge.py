@@ -13,7 +13,7 @@ spark.sql("CREATE SCHEMA IF NOT EXISTS sales")
 spark.sql("CREATE VOLUME IF NOT EXISTS sales.raw")
 raw = f"/Volumes/{catalog}/sales/raw"
 
-SOURCE = "https://datavidhya-revamp.s3.amazonaws.com/labs/datavidhya-labs/databricks-delta-time-travel-merge/data/"
+SOURCE = "https://raw.githubusercontent.com/dsouzaankit/cloud-data-engineering-labs/main/databricks-delta-time-travel-merge/input%20datasets/"
 for f in ["orders_snapshot.csv", "changes_2026-09-22.csv", "changes_2026-09-23.csv"]:
     urllib.request.urlretrieve(SOURCE + f, f"{raw}/{f}")
 

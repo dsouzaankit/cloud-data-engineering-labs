@@ -1,6 +1,6 @@
 # Incremental loads from Azure SQL with Data Factory watermarks
 
-Lab: https://datavidhya.com/labs/adf-incremental-load-watermark/ (Medium, Azure). Done on 2026-12-16.
+Guided lab (Medium, Azure). Done on 2026-12-16.
 
 **Outcome:** 7 of 7 stages, nothing blocked or substituted.
 

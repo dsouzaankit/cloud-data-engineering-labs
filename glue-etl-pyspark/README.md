@@ -1,6 +1,6 @@
 # Glue ETL: raw CSV to curated Parquet
 
-Lab: https://datavidhya.com/labs/glue-etl-pyspark/ (Medium, AWS, region ap-south-1). Done on 2026-12-16.
+Guided lab (Medium, AWS, region ap-south-1). Done on 2026-12-16.
 
 **Outcome:** 6 of 6 stages, with the real Glue job.
 

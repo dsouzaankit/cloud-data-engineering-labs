@@ -1,6 +1,6 @@
 # Build a Fabric lakehouse with a OneLake shortcut and a dataflow
 
-Lab: https://datavidhya.com/labs/fabric-lakehouse-onelake-shortcut/ (Medium, Azure/Fabric). Done on 2026-12-16.
+Guided lab (Medium, Azure/Fabric). Done on 2026-12-16.
 
 **Outcome:** 11 of 11 stages, nothing blocked or substituted.
 
